@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T05:39:28.398Z",
+  "updatedAt": "2026-11-29T04:45:33.463Z",
   "items": [
     {
       "id": "7669826",
@@ -29,16 +29,6 @@
       "price": 59000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261104/7704070/7704070_17937706044648_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7704070",
-      "category": "아우터"
-    },
-    {
-      "id": "7630891",
-      "site": "musinsa",
-      "name": "위드 메리노 울 반집업 니트_3Color",
-      "brand": "무드인사이드",
-      "price": 139900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261027/7630891/7630891_17930835730198_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7630891",
       "category": "아우터"
     },
     {
@@ -109,16 +99,6 @@
       "price": 55500,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261029/7659614/7659614_17938568852429_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7659614",
-      "category": "아우터"
-    },
-    {
-      "id": "7764767",
-      "site": "musinsa",
-      "name": "코소 비치 아트웍 기모 맨투맨 (2COLOR)",
-      "brand": "코소",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261111/7764767/7764767_17948063763264_500.png",
-      "productUrl": "https://www.musinsa.com/app/goods/7764767",
       "category": "아우터"
     }
   ]
