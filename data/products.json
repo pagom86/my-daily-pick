@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:45:33.463Z",
+  "updatedAt": "2026-11-30T05:18:09.447Z",
   "items": [
     {
       "id": "7669826",
@@ -29,6 +29,16 @@
       "price": 59000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261104/7704070/7704070_17937706044648_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7704070",
+      "category": "아우터"
+    },
+    {
+      "id": "7630891",
+      "site": "musinsa",
+      "name": "위드 메리노 울 반집업 니트_3Color",
+      "brand": "무드인사이드",
+      "price": 139900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261027/7630891/7630891_17930835730198_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7630891",
       "category": "아우터"
     },
     {
