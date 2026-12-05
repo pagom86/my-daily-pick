@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:12:00.263Z",
+  "updatedAt": "2026-12-05T05:21:52.099Z",
   "items": [
     {
       "id": "7553745",
@@ -72,16 +72,6 @@
       "category": "아우터"
     },
     {
-      "id": "7858481",
-      "site": "musinsa",
-      "name": "[나루토] 반팔 티셔츠(Blue)_SPRLH11U05",
-      "brand": "스파오",
-      "price": 25900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858481/7858481_17955804851196_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7858481",
-      "category": "아우터"
-    },
-    {
       "id": "7838751",
       "site": "musinsa",
       "name": "UNISEX REFINED COTTON SHIRT_UDSH6C101_BUTTER",
@@ -109,6 +99,16 @@
       "price": 199000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261111/7761716/7761716_17943587972528_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7761716",
+      "category": "아우터"
+    },
+    {
+      "id": "7858495",
+      "site": "musinsa",
+      "name": "[나루토] 반팔 티셔츠(Multi)_SPRLH11U05",
+      "brand": "스파오",
+      "price": 25900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858495/7858495_17955804685340_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7858495",
       "category": "아우터"
     },
     {
