@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T09:08:43.640Z",
+  "updatedAt": "2026-12-09T08:42:53.494Z",
   "items": [
     {
-      "id": "7553745",
+      "id": "7751368",
       "site": "musinsa",
-      "name": "Fray Hooded Top (charcoal)",
-      "brand": "카키포인트",
-      "price": 132000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261019/7553745/7553745_17947885334465_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7553745",
+      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
+      "brand": "씨타",
+      "price": 89000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7751368",
       "category": "아우터"
     },
     {
@@ -62,6 +62,16 @@
       "category": "아우터"
     },
     {
+      "id": "7553395",
+      "site": "musinsa",
+      "name": "FOLDED COLLAR WOOL KNIT [CHARCOAL]",
+      "brand": "뚜오미오",
+      "price": 119000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261019/7553395/7553395_17947939175690_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7553395",
+      "category": "아우터"
+    },
+    {
       "id": "7810732",
       "site": "musinsa",
       "name": "Same henry hoodie long sleeve tee - Ivory",
@@ -69,6 +79,16 @@
       "price": 72000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7810732/7810732_17951505914532_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7810732",
+      "category": "아우터"
+    },
+    {
+      "id": "7858962",
+      "site": "musinsa",
+      "name": "스트라이프 헤비 플리스 풀오버 (블랙/화이트",
+      "brand": "앤드어게인",
+      "price": 105900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858962/7858962_17950727336453_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7858962",
       "category": "아우터"
     },
     {
@@ -82,16 +102,6 @@
       "category": "아우터"
     },
     {
-      "id": "7683933",
-      "site": "musinsa",
-      "name": "패치 플리스 반집업 티셔츠_S6DTS003A",
-      "brand": "페이지플린",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261102/7683933/7683933_17936108256665_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7683933",
-      "category": "아우터"
-    },
-    {
       "id": "7761716",
       "site": "musinsa",
       "name": "모스 폴라텍 알파 120 후디 LIGHT GREY",
@@ -99,16 +109,6 @@
       "price": 199000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261111/7761716/7761716_17943587972528_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7761716",
-      "category": "아우터"
-    },
-    {
-      "id": "7858495",
-      "site": "musinsa",
-      "name": "[나루토] 반팔 티셔츠(Multi)_SPRLH11U05",
-      "brand": "스파오",
-      "price": 25900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858495/7858495_17955804685340_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7858495",
       "category": "아우터"
     },
     {
