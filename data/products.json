@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-10T12:12:21.024Z",
+  "updatedAt": "2026-12-11T12:57:44.470Z",
   "items": [
+    {
+      "id": "7751368",
+      "site": "musinsa",
+      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
+      "brand": "씨타",
+      "price": 89000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7751368",
+      "category": "아우터"
+    },
     {
       "id": "7850625",
       "site": "musinsa",
@@ -62,6 +72,16 @@
       "category": "아우터"
     },
     {
+      "id": "7870287",
+      "site": "musinsa",
+      "name": "기묘한 이야기 반팔 티셔츠 3종",
+      "brand": "넷플릭스 기묘한 이야기",
+      "price": 42000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261123/7870287/7870287_17956125664523_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7870287",
+      "category": "아우터"
+    },
+    {
       "id": "7810732",
       "site": "musinsa",
       "name": "Same henry hoodie long sleeve tee - Ivory",
@@ -92,6 +112,16 @@
       "category": "아우터"
     },
     {
+      "id": "7711440",
+      "site": "musinsa",
+      "name": "dg v neck knit (dark grey)",
+      "brand": "미드나잇 무브",
+      "price": 138000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261105/7711440/7711440_17949916843103_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7711440",
+      "category": "아우터"
+    },
+    {
       "id": "7761716",
       "site": "musinsa",
       "name": "모스 폴라텍 알파 120 후디 LIGHT GREY",
@@ -119,6 +149,16 @@
       "price": 89000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261112/7774483/7774483_17944498149631_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7774483",
+      "category": "아우터"
+    },
+    {
+      "id": "7812272",
+      "site": "musinsa",
+      "name": "Essentials Small Logo Feel Cozy 스웨트셔츠 IX7943",
+      "brand": "아디다스",
+      "price": 59000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7812272/7812272_17949836109884_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7812272",
       "category": "아우터"
     }
   ]
