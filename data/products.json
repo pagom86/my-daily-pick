@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-11T12:57:44.470Z",
+  "updatedAt": "2026-12-12T13:04:52.403Z",
   "items": [
-    {
-      "id": "7751368",
-      "site": "musinsa",
-      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
-      "brand": "씨타",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7751368",
-      "category": "아우터"
-    },
     {
       "id": "7850625",
       "site": "musinsa",
@@ -19,16 +9,6 @@
       "price": 72000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7850625/7850625_17950689229330_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7850625",
-      "category": "아우터"
-    },
-    {
-      "id": "7812278",
-      "site": "musinsa",
-      "name": "3스트라이프 플리스 오버사이즈 스웨트셔츠",
-      "brand": "아디다스",
-      "price": 79000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7812278/7812278_17949836011288_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7812278",
       "category": "아우터"
     },
     {
@@ -69,16 +49,6 @@
       "price": 119000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261019/7553395/7553395_17947939175690_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7553395",
-      "category": "아우터"
-    },
-    {
-      "id": "7870287",
-      "site": "musinsa",
-      "name": "기묘한 이야기 반팔 티셔츠 3종",
-      "brand": "넷플릭스 기묘한 이야기",
-      "price": 42000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261123/7870287/7870287_17956125664523_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7870287",
       "category": "아우터"
     },
     {
@@ -159,6 +129,16 @@
       "price": 59000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7812272/7812272_17949836109884_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7812272",
+      "category": "아우터"
+    },
+    {
+      "id": "7791935",
+      "site": "musinsa",
+      "name": "(기모)Double Layer Brushed Hoodie (black/gray)",
+      "brand": "스케이터락",
+      "price": 89000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261113/7791935/7791935_17945578615879_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7791935",
       "category": "아우터"
     }
   ]
