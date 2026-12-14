@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:56:47.393Z",
+  "updatedAt": "2026-12-14T11:44:06.324Z",
   "items": [
     {
       "id": "7850625",
@@ -89,6 +89,16 @@
       "price": 138000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261105/7711440/7711440_17949916843103_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7711440",
+      "category": "아우터"
+    },
+    {
+      "id": "7810457",
+      "site": "musinsa",
+      "name": "크리스마스 퍼피루돌프 오버사이즈 맨투맨 티셔츠 3COLOR",
+      "brand": "이지스티치",
+      "price": 47400,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7810457/7810457_17948846504273_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7810457",
       "category": "아우터"
     },
     {
