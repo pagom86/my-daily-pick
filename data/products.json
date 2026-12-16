@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:47:07.803Z",
+  "updatedAt": "2026-12-16T10:42:55.525Z",
   "items": [
     {
       "id": "7850625",
@@ -12,13 +12,23 @@
       "category": "아우터"
     },
     {
-      "id": "7762175",
+      "id": "7711440",
       "site": "musinsa",
-      "name": "모스 폴라텍 알파 120 반집업 LIGHT GREY",
-      "brand": "시에라디자인",
-      "price": 189000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261111/7762175/7762175_17943602202132_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7762175",
+      "name": "dg v neck knit (dark grey)",
+      "brand": "미드나잇 무브",
+      "price": 138000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261105/7711440/7711440_17949916843103_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7711440",
+      "category": "아우터"
+    },
+    {
+      "id": "7859011",
+      "site": "musinsa",
+      "name": "스트라이프 헤비 플리스 풀오버 (스카이블루/브라운",
+      "brand": "앤드어게인",
+      "price": 105900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7859011/7859011_17950732819418_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7859011",
       "category": "아우터"
     },
     {
@@ -62,16 +72,6 @@
       "category": "아우터"
     },
     {
-      "id": "7858962",
-      "site": "musinsa",
-      "name": "스트라이프 헤비 플리스 풀오버 (블랙/화이트",
-      "brand": "앤드어게인",
-      "price": 105900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858962/7858962_17950727336453_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7858962",
-      "category": "아우터"
-    },
-    {
       "id": "7838751",
       "site": "musinsa",
       "name": "UNISEX REFINED COTTON SHIRT_UDSH6C101_BUTTER",
@@ -82,23 +82,23 @@
       "category": "아우터"
     },
     {
-      "id": "7711440",
+      "id": "7885302",
       "site": "musinsa",
-      "name": "dg v neck knit (dark grey)",
-      "brand": "미드나잇 무브",
-      "price": 138000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261105/7711440/7711440_17949916843103_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7711440",
+      "name": "베이직 라운드넥 래글런 긴팔 니트 (WIDDNT010)",
+      "brand": "위시드",
+      "price": 79000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261125/7885302/7885302_17955827618428_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7885302",
       "category": "아우터"
     },
     {
-      "id": "7761716",
+      "id": "7858962",
       "site": "musinsa",
-      "name": "모스 폴라텍 알파 120 후디 LIGHT GREY",
-      "brand": "시에라디자인",
-      "price": 199000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261111/7761716/7761716_17943587972528_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7761716",
+      "name": "스트라이프 헤비 플리스 풀오버 (블랙/화이트",
+      "brand": "앤드어게인",
+      "price": 105900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858962/7858962_17950727336453_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7858962",
       "category": "아우터"
     },
     {
@@ -109,16 +109,6 @@
       "price": 42500,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261118/7824167/7824167_17949836702104_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7824167",
-      "category": "아우터"
-    },
-    {
-      "id": "7774483",
-      "site": "musinsa",
-      "name": "Soft Brush Stripe Hoodie Gray",
-      "brand": "에스이에스티",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261112/7774483/7774483_17944498149631_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7774483",
       "category": "아우터"
     },
     {
@@ -139,6 +129,16 @@
       "price": 89000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261113/7791935/7791935_17945578615879_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7791935",
+      "category": "아우터"
+    },
+    {
+      "id": "7859423",
+      "site": "musinsa",
+      "name": "DD_Oversized hooded knit sweater",
+      "brand": "던드롭",
+      "price": 49000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7859423/7859423_17950781859451_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7859423",
       "category": "아우터"
     }
   ]
