@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-16T10:42:55.525Z",
+  "updatedAt": "2026-12-17T04:01:33.596Z",
   "items": [
+    {
+      "id": "7898254",
+      "site": "musinsa",
+      "name": "소프트 V넥 반버튼 긴팔 니트 (NQ4KT066L0)",
+      "brand": "나인식스뉴욕",
+      "price": 109000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261126/7898254/7898254_17956843698727_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7898254",
+      "category": "아우터"
+    },
+    {
+      "id": "7751368",
+      "site": "musinsa",
+      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
+      "brand": "씨타",
+      "price": 89000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7751368",
+      "category": "아우터"
+    },
     {
       "id": "7850625",
       "site": "musinsa",
@@ -69,16 +89,6 @@
       "price": 72000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7810732/7810732_17951505914532_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7810732",
-      "category": "아우터"
-    },
-    {
-      "id": "7838751",
-      "site": "musinsa",
-      "name": "UNISEX REFINED COTTON SHIRT_UDSH6C101_BUTTER",
-      "brand": "던스트",
-      "price": 99000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261118/7838751/7838751_17949905226452_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7838751",
       "category": "아우터"
     },
     {
