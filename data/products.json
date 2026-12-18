@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:01:33.596Z",
+  "updatedAt": "2026-12-18T03:20:54.714Z",
   "items": [
     {
       "id": "7898254",
@@ -9,6 +9,16 @@
       "price": 109000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261126/7898254/7898254_17956843698727_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7898254",
+      "category": "아우터"
+    },
+    {
+      "id": "7859011",
+      "site": "musinsa",
+      "name": "스트라이프 헤비 플리스 풀오버 (스카이블루/브라운",
+      "brand": "앤드어게인",
+      "price": 105900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7859011/7859011_17950732819418_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7859011",
       "category": "아우터"
     },
     {
@@ -42,16 +52,6 @@
       "category": "아우터"
     },
     {
-      "id": "7859011",
-      "site": "musinsa",
-      "name": "스트라이프 헤비 플리스 풀오버 (스카이블루/브라운",
-      "brand": "앤드어게인",
-      "price": 105900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7859011/7859011_17950732819418_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7859011",
-      "category": "아우터"
-    },
-    {
       "id": "7702861",
       "site": "musinsa",
       "name": "립 쿼터 집업 니트_3 COLOR",
@@ -62,13 +62,13 @@
       "category": "아우터"
     },
     {
-      "id": "7804781",
+      "id": "7948325",
       "site": "musinsa",
-      "name": "헤리티지 홀스 피그먼트 하프 집업 스모크블랙",
-      "brand": "꼼파뇨",
-      "price": 80000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261116/7804781/7804781_17972934800816_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7804781",
+      "name": "Ski Raglan Long Top - Ivory(Grey)",
+      "brand": "썸웨어버터",
+      "price": 69000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261203/7948325/7948325_17967818690856_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7948325",
       "category": "아우터"
     },
     {
@@ -92,13 +92,23 @@
       "category": "아우터"
     },
     {
-      "id": "7885302",
+      "id": "7804781",
       "site": "musinsa",
-      "name": "베이직 라운드넥 래글런 긴팔 니트 (WIDDNT010)",
-      "brand": "위시드",
-      "price": 79000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261125/7885302/7885302_17955827618428_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7885302",
+      "name": "헤리티지 홀스 피그먼트 하프 집업 스모크블랙",
+      "brand": "꼼파뇨",
+      "price": 80000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261116/7804781/7804781_17972934800816_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7804781",
+      "category": "아우터"
+    },
+    {
+      "id": "7936145",
+      "site": "musinsa",
+      "name": "[UMBRO X KASINA] 와플 롱슬리브 티셔츠 챠콜 UR321ORL91",
+      "brand": "엄브로",
+      "price": 99900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261202/7936145/7936145_17961779374981_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7936145",
       "category": "아우터"
     },
     {
@@ -109,46 +119,6 @@
       "price": 105900,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858962/7858962_17950727336453_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7858962",
-      "category": "아우터"
-    },
-    {
-      "id": "7824167",
-      "site": "musinsa",
-      "name": "스몰포켓 바라클라바 후드티 (멜란지 그레이)",
-      "brand": "고리",
-      "price": 42500,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261118/7824167/7824167_17949836702104_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7824167",
-      "category": "아우터"
-    },
-    {
-      "id": "7812272",
-      "site": "musinsa",
-      "name": "Essentials Small Logo Feel Cozy 스웨트셔츠 IX7943",
-      "brand": "아디다스",
-      "price": 59000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7812272/7812272_17949836109884_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7812272",
-      "category": "아우터"
-    },
-    {
-      "id": "7791935",
-      "site": "musinsa",
-      "name": "(기모)Double Layer Brushed Hoodie (black/gray)",
-      "brand": "스케이터락",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261113/7791935/7791935_17945578615879_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7791935",
-      "category": "아우터"
-    },
-    {
-      "id": "7859423",
-      "site": "musinsa",
-      "name": "DD_Oversized hooded knit sweater",
-      "brand": "던드롭",
-      "price": 49000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7859423/7859423_17950781859451_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7859423",
       "category": "아우터"
     }
   ]
