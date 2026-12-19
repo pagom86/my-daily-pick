@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:20:54.714Z",
+  "updatedAt": "2026-12-19T03:14:20.276Z",
   "items": [
     {
       "id": "7898254",
@@ -19,16 +19,6 @@
       "price": 105900,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7859011/7859011_17950732819418_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7859011",
-      "category": "아우터"
-    },
-    {
-      "id": "7751368",
-      "site": "musinsa",
-      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
-      "brand": "씨타",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7751368",
       "category": "아우터"
     },
     {
@@ -62,16 +52,6 @@
       "category": "아우터"
     },
     {
-      "id": "7948325",
-      "site": "musinsa",
-      "name": "Ski Raglan Long Top - Ivory(Grey)",
-      "brand": "썸웨어버터",
-      "price": 69000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261203/7948325/7948325_17967818690856_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7948325",
-      "category": "아우터"
-    },
-    {
       "id": "7553395",
       "site": "musinsa",
       "name": "FOLDED COLLAR WOOL KNIT [CHARCOAL]",
@@ -99,6 +79,16 @@
       "price": 80000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261116/7804781/7804781_17972934800816_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7804781",
+      "category": "아우터"
+    },
+    {
+      "id": "7858495",
+      "site": "musinsa",
+      "name": "[나루토] 반팔 티셔츠(Multi)_SPRLH11U05",
+      "brand": "스파오",
+      "price": 25900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858495/7858495_17955804685340_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7858495",
       "category": "아우터"
     },
     {
