@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:58:55.958Z",
+  "updatedAt": "2026-12-21T03:16:17.067Z",
   "items": [
     {
       "id": "7898254",
@@ -9,16 +9,6 @@
       "price": 109000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261126/7898254/7898254_17956843698727_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7898254",
-      "category": "아우터"
-    },
-    {
-      "id": "7751368",
-      "site": "musinsa",
-      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
-      "brand": "씨타",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7751368",
       "category": "아우터"
     },
     {
@@ -49,6 +39,16 @@
       "price": 87000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261104/7702861/7702861_17949838902650_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7702861",
+      "category": "아우터"
+    },
+    {
+      "id": "7948325",
+      "site": "musinsa",
+      "name": "Ski Raglan Long Top - Ivory(Grey)",
+      "brand": "썸웨어버터",
+      "price": 69000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261203/7948325/7948325_17967818690856_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7948325",
       "category": "아우터"
     },
     {
