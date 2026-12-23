@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:59:36.269Z",
+  "updatedAt": "2026-12-23T04:08:48.560Z",
   "items": [
     {
       "id": "7898254",
@@ -12,63 +12,33 @@
       "category": "아우터"
     },
     {
-      "id": "7850625",
+      "id": "7751368",
       "site": "musinsa",
-      "name": "ELSOM SHERPA HALF ZIP ANORAK 3COL_YELLOW",
-      "brand": "헤인트",
-      "price": 72000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7850625/7850625_17950689229330_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7850625",
+      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
+      "brand": "씨타",
+      "price": 89000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7751368",
       "category": "아우터"
     },
     {
-      "id": "7711440",
+      "id": "7972646",
       "site": "musinsa",
-      "name": "dg v neck knit (dark grey)",
-      "brand": "미드나잇 무브",
-      "price": 138000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261105/7711440/7711440_17949916843103_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7711440",
+      "name": "V넥 아가일 니트 - Charcoal",
+      "brand": "아워호프",
+      "price": 74000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261207/7972646/7972646_17967188863214_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7972646",
       "category": "아우터"
     },
     {
-      "id": "7702861",
+      "id": "7870287",
       "site": "musinsa",
-      "name": "립 쿼터 집업 니트_3 COLOR",
-      "brand": "데이",
-      "price": 87000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261104/7702861/7702861_17949838902650_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7702861",
-      "category": "아우터"
-    },
-    {
-      "id": "7553395",
-      "site": "musinsa",
-      "name": "FOLDED COLLAR WOOL KNIT [CHARCOAL]",
-      "brand": "뚜오미오",
-      "price": 119000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261019/7553395/7553395_17947939175690_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7553395",
-      "category": "아우터"
-    },
-    {
-      "id": "7810732",
-      "site": "musinsa",
-      "name": "Same henry hoodie long sleeve tee - Ivory",
-      "brand": "어패럴아카이브",
-      "price": 72000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261117/7810732/7810732_17951505914532_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7810732",
-      "category": "아우터"
-    },
-    {
-      "id": "7804781",
-      "site": "musinsa",
-      "name": "헤리티지 홀스 피그먼트 하프 집업 스모크블랙",
-      "brand": "꼼파뇨",
-      "price": 80000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261116/7804781/7804781_17972934800816_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7804781",
+      "name": "기묘한 이야기 반팔 티셔츠 3종",
+      "brand": "넷플릭스 기묘한 이야기",
+      "price": 42000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261123/7870287/7870287_17956125664523_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7870287",
       "category": "아우터"
     },
     {
@@ -82,13 +52,23 @@
       "category": "아우터"
     },
     {
-      "id": "7858962",
+      "id": "7365888",
       "site": "musinsa",
-      "name": "스트라이프 헤비 플리스 풀오버 (블랙/화이트",
-      "brand": "앤드어게인",
-      "price": 105900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858962/7858962_17950727336453_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7858962",
+      "name": "엣지 포스 숏 슬리브 티",
+      "brand": "오클리",
+      "price": 42000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20260918/7365888/7365888_17945465864676_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7365888",
+      "category": "아우터"
+    },
+    {
+      "id": "7858495",
+      "site": "musinsa",
+      "name": "[나루토] 반팔 티셔츠(Multi)_SPRLH11U05",
+      "brand": "스파오",
+      "price": 25900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858495/7858495_17955804685340_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7858495",
       "category": "아우터"
     }
   ]
