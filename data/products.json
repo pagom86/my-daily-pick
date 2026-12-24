@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:08:48.560Z",
+  "updatedAt": "2026-12-24T04:15:36.056Z",
   "items": [
     {
       "id": "7898254",
@@ -12,13 +12,13 @@
       "category": "아우터"
     },
     {
-      "id": "7751368",
+      "id": "7948325",
       "site": "musinsa",
-      "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
-      "brand": "씨타",
-      "price": 89000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7751368",
+      "name": "Ski Raglan Long Top - Ivory(Grey)",
+      "brand": "썸웨어버터",
+      "price": 69000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261203/7948325/7948325_17967818690856_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7948325",
       "category": "아우터"
     },
     {
@@ -29,16 +29,6 @@
       "price": 74000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261207/7972646/7972646_17967188863214_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7972646",
-      "category": "아우터"
-    },
-    {
-      "id": "7870287",
-      "site": "musinsa",
-      "name": "기묘한 이야기 반팔 티셔츠 3종",
-      "brand": "넷플릭스 기묘한 이야기",
-      "price": 42000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261123/7870287/7870287_17956125664523_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7870287",
       "category": "아우터"
     },
     {
@@ -69,6 +59,16 @@
       "price": 25900,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261119/7858495/7858495_17955804685340_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7858495",
+      "category": "아우터"
+    },
+    {
+      "id": "7906256",
+      "site": "musinsa",
+      "name": "스포츠 클럽 레글런 긴팔티 네이비",
+      "brand": "노이커먼",
+      "price": 49000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261127/7906256/7906256_17957626316376_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7906256",
       "category": "아우터"
     }
   ]
