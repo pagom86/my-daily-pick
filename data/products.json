@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:59:00.330Z",
+  "updatedAt": "2026-12-26T03:58:05.551Z",
   "items": [
     {
       "id": "7913265",
@@ -19,6 +19,16 @@
       "price": 109000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261126/7898254/7898254_17956843698727_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7898254",
+      "category": "아우터"
+    },
+    {
+      "id": "7948325",
+      "site": "musinsa",
+      "name": "Ski Raglan Long Top - Ivory(Grey)",
+      "brand": "썸웨어버터",
+      "price": 69000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261203/7948325/7948325_17967818690856_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7948325",
       "category": "아우터"
     },
     {
@@ -89,6 +99,16 @@
       "price": 49900,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261209/7992422/7992422_17974079344833_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7992422",
+      "category": "아우터"
+    },
+    {
+      "id": "8013648",
+      "site": "musinsa",
+      "name": "레이어드 헨리넥 후드 긴팔티_SPLWH12G02",
+      "brand": "스파오",
+      "price": 39900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261211/8013648/8013648_17969664471509_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/8013648",
       "category": "아우터"
     }
   ]
