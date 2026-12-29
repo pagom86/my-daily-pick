@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:01:01.080Z",
+  "updatedAt": "2026-12-29T05:24:53.207Z",
   "items": [
     {
       "id": "7913265",
@@ -42,6 +42,36 @@
       "category": "아우터"
     },
     {
+      "id": "7936145",
+      "site": "musinsa",
+      "name": "[UMBRO X KASINA] 와플 롱슬리브 티셔츠 챠콜 UR321ORL91",
+      "brand": "엄브로",
+      "price": 99900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261202/7936145/7936145_17984277166577_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7936145",
+      "category": "아우터"
+    },
+    {
+      "id": "7957089",
+      "site": "musinsa",
+      "name": "소프트 V넥 하프버튼 긴팔 니트 (WIDDNT021)",
+      "brand": "위시드",
+      "price": 109000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261204/7957089/7957089_17963587942993_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7957089",
+      "category": "아우터"
+    },
+    {
+      "id": "7365888",
+      "site": "musinsa",
+      "name": "엣지 포스 숏 슬리브 티 - 피치 블랙 / FOA408644021",
+      "brand": "오클리",
+      "price": 42000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20260918/7365888/7365888_17945465864676_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7365888",
+      "category": "아우터"
+    },
+    {
       "id": "7906256",
       "site": "musinsa",
       "name": "스포츠 클럽 레글런 긴팔티 네이비",
@@ -62,16 +92,6 @@
       "category": "아우터"
     },
     {
-      "id": "7992422",
-      "site": "musinsa",
-      "name": "버튼업 스트라이프 후드 티셔츠 RE LWGV24A_MIWLWH10QA",
-      "brand": "미쏘",
-      "price": 49900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261209/7992422/7992422_17974079344833_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7992422",
-      "category": "아우터"
-    },
-    {
       "id": "8013648",
       "site": "musinsa",
       "name": "레이어드 헨리넥 후드 긴팔티_SPLWH12G02",
@@ -79,6 +99,16 @@
       "price": 39900,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261211/8013648/8013648_17969664471509_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/8013648",
+      "category": "아우터"
+    },
+    {
+      "id": "4020815",
+      "site": "musinsa",
+      "name": "Comfort Shirt_Typewriter - 6 Color",
+      "brand": "포터리",
+      "price": 189000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20240403/4020815/4020815_17191934630098_500.png",
+      "productUrl": "https://www.musinsa.com/app/goods/4020815",
       "category": "아우터"
     }
   ]
