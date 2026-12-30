@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:24:53.207Z",
+  "updatedAt": "2026-12-30T04:19:01.125Z",
   "items": [
     {
       "id": "7913265",
@@ -9,16 +9,6 @@
       "price": 129000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261129/7913265/7913265_17959298650888_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7913265",
-      "category": "아우터"
-    },
-    {
-      "id": "7898254",
-      "site": "musinsa",
-      "name": "소프트 V넥 반버튼 긴팔 니트 (NQ4KT066L0)",
-      "brand": "나인식스뉴욕",
-      "price": 109000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261126/7898254/7898254_17956843698727_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7898254",
       "category": "아우터"
     },
     {
@@ -52,26 +42,6 @@
       "category": "아우터"
     },
     {
-      "id": "7957089",
-      "site": "musinsa",
-      "name": "소프트 V넥 하프버튼 긴팔 니트 (WIDDNT021)",
-      "brand": "위시드",
-      "price": 109000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261204/7957089/7957089_17963587942993_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7957089",
-      "category": "아우터"
-    },
-    {
-      "id": "7365888",
-      "site": "musinsa",
-      "name": "엣지 포스 숏 슬리브 티 - 피치 블랙 / FOA408644021",
-      "brand": "오클리",
-      "price": 42000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20260918/7365888/7365888_17945465864676_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7365888",
-      "category": "아우터"
-    },
-    {
       "id": "7906256",
       "site": "musinsa",
       "name": "스포츠 클럽 레글런 긴팔티 네이비",
@@ -92,6 +62,16 @@
       "category": "아우터"
     },
     {
+      "id": "7992422",
+      "site": "musinsa",
+      "name": "버튼업 스트라이프 후드 티셔츠 RE LWGV24A_MIWLWH10QA",
+      "brand": "미쏘",
+      "price": 49900,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261209/7992422/7992422_17974079344833_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7992422",
+      "category": "아우터"
+    },
+    {
       "id": "8013648",
       "site": "musinsa",
       "name": "레이어드 헨리넥 후드 긴팔티_SPLWH12G02",
@@ -109,6 +89,36 @@
       "price": 189000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20240403/4020815/4020815_17191934630098_500.png",
       "productUrl": "https://www.musinsa.com/app/goods/4020815",
+      "category": "아우터"
+    },
+    {
+      "id": "4707042",
+      "site": "musinsa",
+      "name": "빈티지 워시드 스트라이프 롱슬리브_브라운",
+      "brand": "이코르",
+      "price": 48000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20250109/4707042/4707042_17944650694833_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/4707042",
+      "category": "아우터"
+    },
+    {
+      "id": "7405133",
+      "site": "musinsa",
+      "name": "[2PACK] 무브먼트 스몰 로고 오버핏 반팔티 2팩 패키지",
+      "brand": "몬스터리퍼블릭",
+      "price": 59000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20260928/7405133/7405133_17905686602899_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7405133",
+      "category": "아우터"
+    },
+    {
+      "id": "7553562",
+      "site": "musinsa",
+      "name": "CLASSIC LOGO HAIRY KNIT BROWN",
+      "brand": "아메스 월드와이드",
+      "price": 69000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261019/7553562/7553562_17927191965813_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7553562",
       "category": "아우터"
     }
   ]
