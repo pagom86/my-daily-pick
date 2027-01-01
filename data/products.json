@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:29:39.025Z",
+  "updatedAt": "2027-01-01T04:46:47.616Z",
   "items": [
     {
       "id": "7913265",
@@ -9,6 +9,16 @@
       "price": 129000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261129/7913265/7913265_17959298650888_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7913265",
+      "category": "아우터"
+    },
+    {
+      "id": "7948325",
+      "site": "musinsa",
+      "name": "Ski Raglan Long Top - Ivory(Grey)",
+      "brand": "썸웨어버터",
+      "price": 69000,
+      "imageUrl": "https://image.msscdn.net/images/goods_img/20261203/7948325/7948325_17967818690856_500.jpg",
+      "productUrl": "https://www.musinsa.com/app/goods/7948325",
       "category": "아우터"
     },
     {
@@ -39,26 +49,6 @@
       "price": 49000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20261127/7906256/7906256_17957626316376_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7906256",
-      "category": "아우터"
-    },
-    {
-      "id": "8056344",
-      "site": "musinsa",
-      "name": "NBNCH11223 / UNI 에센셜 반집업 맨투맨 (BLACK)",
-      "brand": "뉴발란스",
-      "price": 99900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261218/8056344/8056344_17975608929066_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/8056344",
-      "category": "아우터"
-    },
-    {
-      "id": "7992422",
-      "site": "musinsa",
-      "name": "버튼업 스트라이프 후드 티셔츠 RE LWGV24A_MIWLWH10QA",
-      "brand": "미쏘",
-      "price": 49900,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261209/7992422/7992422_17974079344833_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7992422",
       "category": "아우터"
     },
     {
@@ -99,16 +89,6 @@
       "price": 59000,
       "imageUrl": "https://image.msscdn.net/images/goods_img/20260928/7405133/7405133_17905686602899_500.jpg",
       "productUrl": "https://www.musinsa.com/app/goods/7405133",
-      "category": "아우터"
-    },
-    {
-      "id": "7553562",
-      "site": "musinsa",
-      "name": "CLASSIC LOGO HAIRY KNIT BROWN",
-      "brand": "아메스 월드와이드",
-      "price": 69000,
-      "imageUrl": "https://image.msscdn.net/images/goods_img/20261019/7553562/7553562_17927191965813_500.jpg",
-      "productUrl": "https://www.musinsa.com/app/goods/7553562",
       "category": "아우터"
     }
   ]
